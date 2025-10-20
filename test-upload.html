@@ -1,0 +1,450 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Paper Analyzer Tester</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <style>
+    body{font-family:system-ui,Arial;margin:28px;background:#f6f8fa;color:#111}
+    .card{max-width:900px;margin:0 auto;background:white;padding:18px;border-radius:8px;box-shadow:0 6px 20px rgba(2,6,23,0.06)}
+    h2{margin-top:0}
+    input[type="text"], textarea{width:100%;padding:8px;border-radius:6px;border:1px solid #e6eef8;margin-top:6px}
+    textarea{min-height:120px;resize:vertical}
+    button{background:#2563eb;color:white;border:none;padding:10px 14px;border-radius:8px;cursor:pointer;font-weight:600}
+    .muted{color:#6b7280;font-size:13px}
+    pre{white-space:pre-wrap;background:#0b1220;color:#cfe8ff;padding:12px;border-radius:8px;max-height:420px;overflow:auto}
+    .row{display:flex;gap:12px;flex-wrap:wrap}
+    .col{flex:1;min-width:220px}
+    .status{margin-left:12px;font-size:13px}
+    .venue-card { background:#eef6ff;padding:10px;border-radius:6px;margin-bottom:8px;border:1px solid #dbeafe; display:flex; gap:12px; align-items:center; justify-content:space-between}
+    .venue-left { flex:1 }
+    .venue-meta { color:#475569; font-size:13px; margin-top:6px }
+    .small { font-size:13px;color:#475569 }
+    .btn-teal { background:#06b6d4; color:#fff; border-radius:6px; padding:8px 12px; border:none; cursor:pointer }
+    .btn-save { background:#2563eb; color:#fff; border-radius:6px; padding:8px 12px; border:none; cursor:pointer }
+    .btn-accept { background:#10b981; color:#fff; border-radius:6px; padding:8px 12px; border:none; cursor:pointer }
+    .spinner { display:inline-block; width:14px; height:14px; border-radius:50%; border:2px solid rgba(255,255,255,0.3); border-top-color:#fff; animation:spin 1s linear infinite; margin-left:8px; vertical-align:middle }
+    @keyframes spin { to { transform:rotate(360deg) } }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h2>Paper Analyzer — Test Upload</h2>
+    <p class="muted">Upload a PDF or paste text. Backend endpoint: <code>http://localhost:5005/api/papers/analyze</code></p>
+
+    <form id="uploadForm" enctype="multipart/form-data">
+      <div class="row">
+        <div class="col">
+          <label>PDF file (optional)</label><br>
+          <input id="file" name="file" type="file" accept=".pdf" />
+        </div>
+        <div style="width:140px">
+          <label>Max results</label><br>
+          <input id="max_results" name="max_results" type="number" min="1" max="20" value="6" />
+        </div>
+      </div>
+
+      <div style="margin-top:12px">
+        <label>Title (optional)</label><br>
+        <input id="title" name="title" type="text" placeholder="Paper title or short query" />
+      </div>
+
+      <div style="margin-top:12px">
+        <label>Or paste paper text / abstract</label><br>
+        <textarea id="text" name="text" placeholder="Paste paper text or abstract here..."></textarea>
+      </div>
+
+      <div style="margin-top:12px;display:flex;align-items:center;gap:12px">
+        <button id="analyzeBtn" type="submit">🔍 Analyze</button>
+        <div class="status" id="status">Idle</div>
+        <div class="status" id="wsStatus" style="margin-left:16px;color:#0b7a6b">WS: disconnected</div>
+      </div>
+    </form>
+
+    <hr style="margin:18px 0" />
+
+    <h3>Result</h3>
+    <div id="summary" class="muted">No result yet</div>
+
+    <div id="topVenue" style="margin-top:12px"></div>
+    <div id="venues" style="margin-top:12px"></div>
+
+    <div id="synthesis" style="margin-top:12px"></div>
+    <div id="ranked" style="margin-top:12px"></div>
+
+    <details style="margin-top:12px">
+      <summary>Raw JSON</summary>
+      <pre id="raw">{"status":"no data"}</pre>
+    </details>
+  </div>
+
+<script>
+(() => {
+  const API_URL = 'http://localhost:5005/api/papers/analyze';
+  const VENUE_UPDATE = 'http://localhost:5005/api/venues/update';
+  const VENUE_LOCATION = 'http://localhost:5005/api/venues/location';
+  const TIMEOUT = 120000;
+
+  const form = document.getElementById('uploadForm');
+  const fileInput = document.getElementById('file');
+  const titleInput = document.getElementById('title');
+  const textInput = document.getElementById('text');
+  const maxResults = document.getElementById('max_results');
+  const statusEl = document.getElementById('status');
+  const rawEl = document.getElementById('raw');
+  const summaryEl = document.getElementById('summary');
+  const synthesisEl = document.getElementById('synthesis');
+  const rankedEl = document.getElementById('ranked');
+  const venuesEl = document.getElementById('venues');
+  const topVenueEl = document.getElementById('topVenue');
+  const analyzeBtn = document.getElementById('analyzeBtn');
+  const wsStatus = document.getElementById('wsStatus');
+
+  let ws = null;
+  function ensureWS() {
+    if (ws && (ws.readyState === WebSocket.OPEN || ws.readyState === WebSocket.CONNECTING)) return;
+    try {
+      ws = new WebSocket((location.protocol === 'https:' ? 'wss' : 'ws') + '://localhost:5005/');
+    } catch (e) {
+      wsStatus.textContent = 'WS: failed';
+      return;
+    }
+    ws.onopen = () => { wsStatus.textContent = 'WS: connected'; wsStatus.style.color = '#0b7a6b'; };
+    ws.onclose = () => { wsStatus.textContent = 'WS: disconnected'; wsStatus.style.color = '#b91c1c'; setTimeout(ensureWS, 3000); };
+    ws.onerror = () => { wsStatus.textContent = 'WS: error'; wsStatus.style.color = '#b91c1c'; };
+    ws.onmessage = (ev) => {
+      try {
+        const msg = JSON.parse(ev.data);
+        handleWsMessage(msg);
+      } catch (e) { /* ignore invalid messages */ }
+    };
+  }
+  ensureWS();
+
+  function handleWsMessage(msg) {
+    if (!msg || !msg.type) return;
+    if (msg.type === 'venues_snapshot' || msg.type === 'venues_updated') {
+      // update preview sample if UI currently empty
+      if (document.querySelectorAll('.venue-card').length === 0) {
+        // you could re-render a small list here — for now just update summary
+        summaryEl.textContent = `Venues known: ${msg.count ?? 'unknown'}`;
+      }
+    } else if (msg.type === 'venue_saved') {
+      // when server broadcasts update, update the single venue card if present
+      const vid = msg.venue && (msg.venue.id || msg.venue.acronym);
+      if (!vid) return;
+      const el = document.querySelector(`[data-venue-id="${CSS.escape(vid)}"]`);
+      if (el) {
+        const meta = el.querySelector('.venue-meta');
+        if (meta) meta.textContent = `Impact score: ${msg.venue.impact_factor ?? msg.venue.impact_score ?? '—'} • Core: ${msg.venue.core_score ?? '—'} • Topic sim: ${msg.venue.topic_similarity ?? '—'}`;
+      }
+    } else if (msg.type === 'progress') {
+      // reflect job progress if you want
+      // example: {type:'progress', step:'pdf_extract_start', job_id:..., ts:...}
+      // we show short text
+      if (msg.step) {
+        statusEl.textContent = `WS: ${msg.step}`;
+      }
+    }
+  }
+
+  function setStatus(msg, isError=false) {
+    statusEl.textContent = msg;
+    statusEl.style.color = isError ? '#dc2626' : '#6b7280';
+  }
+  function clearOutput() {
+    rawEl.textContent = '';
+    summaryEl.textContent = '';
+    synthesisEl.innerHTML = '';
+    rankedEl.innerHTML = '';
+    venuesEl.innerHTML = '';
+    topVenueEl.innerHTML = '';
+  }
+
+  async function fetchWithTimeout(resource, options = {}) {
+    const controller = new AbortController();
+    const id = setTimeout(() => controller.abort(), TIMEOUT);
+    options.signal = controller.signal;
+    try {
+      const res = await fetch(resource, options);
+      clearTimeout(id);
+      return res;
+    } catch (err) {
+      clearTimeout(id);
+      throw err;
+    }
+  }
+
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    analyzeBtn.disabled = true;
+    clearOutput();
+    setStatus('Preparing request...');
+
+    const file = fileInput.files && fileInput.files[0];
+    const title = titleInput.value.trim();
+    const text = textInput.value.trim();
+    const mr = maxResults.value || '6';
+
+    if (!file && (!text || text.length < 30) && !title) {
+      setStatus('Provide a PDF, or paste text, or enter a title', true);
+      analyzeBtn.disabled = false;
+      return;
+    }
+
+    try {
+      setStatus('Sending to server...');
+      let response;
+      if (file) {
+        const fd = new FormData();
+        fd.append('file', file);
+        if (title) fd.append('title', title);
+        if (text) fd.append('text', text);
+        fd.append('max_results', mr);
+        response = await fetchWithTimeout(API_URL, { method: 'POST', body: fd });
+      } else {
+        response = await fetchWithTimeout(API_URL, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ title, text, max_results: mr })
+        });
+      }
+
+      if (!response.ok) {
+        const txt = await response.text().catch(()=>null);
+        setStatus('Server error: ' + response.status, true);
+        rawEl.textContent = txt || `HTTP ${response.status}`;
+        analyzeBtn.disabled = false;
+        return;
+      }
+
+      setStatus('Processing response...');
+      const jsonRaw = await response.json();
+      const json = (jsonRaw && jsonRaw.analysis) ? jsonRaw.analysis : jsonRaw;
+
+      summaryEl.textContent = `Query: ${json.query || '—'} • Related: ${json.related_count || 0} • Tavily raw: ${json.tavily_raw_count || 0}`;
+      if (Array.isArray(json.warnings) && json.warnings.length) {
+        summaryEl.textContent += ' • Warnings: ' + json.warnings.join(' | ');
+      }
+
+      // synthesis
+      if (json.synthesis) {
+        synthesisEl.innerHTML = '<strong>Synthesis</strong><div style="background:#111;color:#fff;padding:10px;border-radius:6px;margin-top:6px;white-space:pre-wrap">' +
+          escapeHtml(json.synthesis) + '</div>';
+      } else synthesisEl.innerHTML = '';
+
+      // ranked related papers
+      rankedEl.innerHTML = '';
+      const ranked = json.ranked || [];
+      if (Array.isArray(ranked) && ranked.length) {
+        const list = document.createElement('div');
+        ranked.forEach((it) => {
+          const card = document.createElement('div');
+          card.style.border = '1px solid #eef2ff';
+          card.style.padding = '10px';
+          card.style.borderRadius = '6px';
+          card.style.marginBottom = '8px';
+          const title = document.createElement('div');
+          title.innerHTML = '<strong>' + escapeHtml(it.title || '(no title)') + '</strong>';
+          const right = document.createElement('div');
+          right.style.float = 'right';
+          const openLink = document.createElement('a');
+          openLink.textContent = 'Open';
+          openLink.href = it.url || '#';
+          openLink.target = '_blank';
+          openLink.style.marginLeft = '8px';
+          const meta = document.createElement('div');
+          meta.className = 'muted';
+          meta.textContent = `Similarity: ${typeof it.similarity === 'number' ? it.similarity : '—'}`;
+          const snippet = document.createElement('div');
+          snippet.style.color = '#6b7280';
+          snippet.style.marginTop = '6px';
+          snippet.textContent = it.snippet || '';
+          card.appendChild(title);
+          card.appendChild(openLink);
+          card.appendChild(meta);
+          card.appendChild(snippet);
+          list.appendChild(card);
+        });
+        rankedEl.appendChild(list);
+      } else {
+        rankedEl.innerHTML = '<div class="muted">No related papers found.</div>';
+      }
+
+      // venue matches (use venue.url returned by backend)
+      venuesEl.innerHTML = '';
+      const venueMatches = json.best_venue_matches || [];
+      if (Array.isArray(venueMatches) && venueMatches.length) {
+        const header = document.createElement('div');
+        header.innerHTML = '<strong>Top Venue Matches</strong>';
+        venuesEl.appendChild(header);
+
+        venueMatches.forEach(v => {
+          const vwrap = document.createElement('div');
+          vwrap.className = 'venue-card';
+          vwrap.setAttribute('data-venue-id', v.id);
+
+          const left = document.createElement('div');
+          left.className = 'venue-left';
+          const nm = document.createElement('div');
+          nm.style.fontWeight = 700;
+          nm.textContent = v.name || v.id;
+          const meta = document.createElement('div');
+          meta.className = 'venue-meta';
+          meta.textContent = `Impact score: ${v.impact_score ?? '—'} • Core: ${v.normalized_rank ?? '—'} • Topic sim: ${v.topic_similarity ?? '—'}`;
+          const loc = document.createElement('div');
+          loc.className = 'small';
+          loc.style.marginTop = '6px';
+          loc.textContent = 'Location: fetching...';
+          loc.setAttribute('data-loc', v.id || v.name);
+
+          left.appendChild(nm);
+          left.appendChild(meta);
+          left.appendChild(loc);
+
+          const right = document.createElement('div');
+          right.style.display = 'flex';
+          right.style.gap = '8px';
+          right.style.alignItems = 'center';
+
+          // Refresh location button
+          const openBtn = document.createElement('button');
+          openBtn.textContent = 'Refresh location';
+          openBtn.className = 'btn-teal';
+          openBtn.onclick = async () => {
+            loc.textContent = 'Location: fetching...';
+            const spinner = document.createElement('span'); spinner.className = 'spinner';
+            openBtn.appendChild(spinner);
+            try {
+              const r = await fetch(VENUE_LOCATION, {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({ id: v.id, url: v.url })
+              });
+              const j = await r.json();
+              if (r.ok && j.location) {
+                loc.textContent = 'Location: ' + j.location;
+              } else {
+                loc.textContent = 'Location: unknown';
+              }
+            } catch (e) {
+              loc.textContent = 'Location: error';
+            } finally {
+              if (spinner && spinner.parentNode) spinner.parentNode.removeChild(spinner);
+            }
+          };
+
+          // impact input (editable)
+          const impactInput = document.createElement('input');
+          impactInput.type = 'text';
+          impactInput.value = v.impact_score ?? '';
+          impactInput.style.width = '70px';
+          impactInput.style.padding = '6px';
+          impactInput.style.borderRadius = '6px';
+          impactInput.style.border = '1px solid #d1d5db';
+
+          // Save button (calls backend to update conferences.json)
+          const saveBtn = document.createElement('button');
+          saveBtn.textContent = 'Save';
+          saveBtn.className = 'btn-save';
+          saveBtn.onclick = async () => {
+            const payload = { id: v.id, impact_factor: impactInput.value, url: v.url || null };
+            try {
+              const r = await fetch(VENUE_UPDATE, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(payload) });
+              if (!r.ok) { alert('Save failed: ' + r.status); return; }
+              const j = await r.json();
+              alert('Saved: ' + (j.updated ? 'updated' : j.added ? 'added' : 'ok'));
+            } catch (e) { alert('Save error: ' + e.message); }
+          };
+
+          // Accept button
+          const acceptBtn = document.createElement('button');
+          acceptBtn.textContent = 'Accept';
+          acceptBtn.className = 'btn-accept';
+          acceptBtn.onclick = () => {
+            alert('Accepted: ' + (v.name || v.id));
+          };
+
+          right.appendChild(openBtn);
+          right.appendChild(impactInput);
+          right.appendChild(saveBtn);
+          right.appendChild(acceptBtn);
+
+          vwrap.appendChild(left);
+          vwrap.appendChild(right);
+
+          // add matched papers area only if provided by backend and non-empty
+          if (v.matched_papers && Array.isArray(v.matched_papers) && v.matched_papers.length > 0) {
+            const mpDiv = document.createElement('div');
+            mpDiv.style.marginTop = '10px';
+            mpDiv.innerHTML = '<strong>Matched papers:</strong>';
+            const ul = document.createElement('ul');
+            v.matched_papers.forEach(mp => {
+              const li = document.createElement('li');
+              const a = document.createElement('a');
+              a.href = mp.url || '#';
+              a.target = '_blank';
+              a.textContent = mp.title || '(no title)';
+              li.appendChild(a);
+              if (typeof mp.similarity === 'number') {
+                li.appendChild(document.createTextNode(' — sim: ' + mp.similarity));
+              }
+              ul.appendChild(li);
+            });
+            mpDiv.appendChild(ul);
+            left.appendChild(mpDiv);
+          }
+
+          venuesEl.appendChild(vwrap);
+        });
+      } else {
+        venuesEl.innerHTML = '<div class="muted">No venue matches available.</div>';
+      }
+
+      // top recommended venue (if present)
+      topVenueEl.innerHTML = '';
+      const topVenue = json.top_recommended_venue || json.top_recommended || null;
+      if (topVenue) {
+        topVenueEl.innerHTML = `<div style="margin-top:10px"><strong>Top recommended venue:</strong>
+          <div class="venue-card">
+            <div class="venue-left">
+              <div style="font-weight:700">${escapeHtml(topVenue.name || topVenue.id)}</div>
+              <div class="venue-meta">Impact score: ${topVenue.impact_score ?? '—'} • Topic sim: ${topVenue.topic_similarity ?? '—'}</div>
+            </div>
+            <div style="display:flex;gap:8px;align-items:center">
+              <button onclick="window.open('${encodeURI(topVenue.url || '#')}', '_blank')" style="background:#06b6d4;color:#fff;border-radius:6px;padding:8px 12px;border:none">Open venue</button>
+            </div>
+          </div></div>`;
+      }
+
+      rawEl.textContent = JSON.stringify(jsonRaw, null, 2);
+      setStatus('Done');
+    } catch (err) {
+      if (err.name === 'AbortError') setStatus('Request timed out (120s). Try again with smaller input.', true);
+      else setStatus('Request failed: ' + (err.message || err), true);
+      rawEl.textContent = String(err);
+    } finally {
+      analyzeBtn.disabled = false;
+    }
+  });
+
+  function escapeHtml(s) {
+    if (!s) return '';
+    return s.replace(/[&<>"']/g, (m) => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":"&#39;"}[m]));
+  }
+
+  // Quick health check & WS ensure
+  (async () => {
+    try {
+      const r = await fetch('http://localhost:5005/health', { cache: 'no-store' });
+      if (r.ok) setStatus('Analyzer reachable');
+      else setStatus('Analyzer reachable (non-OK response)', true);
+    } catch (e) {
+      setStatus('Analyzer unreachable – start server (node server.js)', true);
+    }
+    ensureWS();
+  })();
+})();
+</script>
+</body>
+</html>

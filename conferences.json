@@ -1,0 +1,1992 @@
+[
+  {
+    "id": "INFOCOMP",
+    "name": "International Conference on Advanced Communications and Computation",
+    "acronym": "INFOCOMP",
+    "url": null,
+    "topics": [],
+    "rank": "Unranked",
+    "impact_factor": 1,
+    "core_score": 0.1
+  },
+  {
+    "id": "ANT",
+    "name": "International Conference on Ambient Systems, Networks and Technologies",
+    "acronym": "ANT",
+    "url": null,
+    "topics": [],
+    "rank": "Unranked",
+    "impact_factor": 4,
+    "core_score": 0.1
+  },
+  {
+    "id": "HCOMP",
+    "name": "AAAI Conference on Human Computation and Crowdsourcing",
+    "acronym": "HCOMP",
+    "url": null,
+    "topics": [],
+    "rank": "B",
+    "impact_factor": 7,
+    "core_score": 0.7
+  },
+  {
+    "id": "SERA",
+    "name": "ACIS Conference on Software Engineering Research, Management and Applications",
+    "acronym": "SERA",
+    "url": null,
+    "topics": [],
+    "rank": "C",
+    "impact_factor": 4,
+    "core_score": 0.5
+  },
+  {
+    "id": "SIGCOMM",
+    "name": "ACM Conference on Applications, Technologies, Architectures, and Protocols for Computer Communication",
+    "acronym": "SIGCOMM",
+    "url": null,
+    "topics": [],
+    "rank": "A*",
+    "impact_factor": 5,
+    "core_score": 1
+  },
+  {
+    "id": "CCS",
+    "name": "ACM Conference on Computer and Communications Security",
+    "acronym": "CCS",
+    "url": null,
+    "topics": [],
+    "rank": "A*",
+    "impact_factor": 30,
+    "core_score": 1
+  },
+  {
+    "id": "CSCW",
+    "name": "ACM Conference on Computer Supported Cooperative Work",
+    "acronym": "CSCW",
+    "url": null,
+    "topics": [],
+    "rank": "A",
+    "impact_factor": 5,
+    "core_score": 0.9
+  },
+  {
+    "id": "EC",
+    "name": "ACM Conference on Economics and Computation",
+    "acronym": "EC",
+    "url": null,
+    "topics": [],
+    "rank": "A*",
+    "impact_factor": 5,
+    "core_score": 1
+  },
+  {
+    "id": "SENSYS",
+    "name": "ACM Conference on Embedded Networked Sensor Systems",
+    "acronym": "SENSYS",
+    "url": null,
+    "topics": [],
+    "rank": "A*",
+    "impact_factor": 10,
+    "core_score": 1
+  },
+  {
+    "id": "EMSOFT",
+    "name": "ACM Conference on Embedded Software",
+    "acronym": "EMSOFT",
+    "url": null,
+    "topics": [],
+    "rank": "Journal published",
+    "impact_factor": 8.5,
+    "core_score": 0.85
+  },
+  {
+    "id": "OOPSLA",
+    "name": "ACM Conference on Object Oriented Programming Systems Languages and Applications",
+    "acronym": "OOPSLA",
+    "url": null,
+    "topics": [],
+    "rank": "A",
+    "impact_factor": 9,
+    "core_score": 0.9
+  },
+  {
+    "id": "ACM_WiSec",
+    "name": "ACM Conference on Security and Privacy in Wireless and Mobile Networks",
+    "acronym": "ACM_WiSec",
+    "url": null,
+    "topics": [],
+    "rank": "B",
+    "impact_factor": 7,
+    "core_score": 0.7
+  },
+  {
+    "id": "SIGITE",
+    "name": "ACM Information Technology Education",
+    "acronym": "SIGITE",
+    "url": null,
+    "topics": [],
+    "rank": "National: USA",
+    "impact_factor": 2,
+    "core_score": 0.2
+  },
+  {
+    "id": "FPGA",
+    "name": "ACM Int'l Symposium on Field Programmable Gate Arrays",
+    "acronym": "FPGA",
+    "url": null,
+    "topics": [],
+    "rank": "TBR",
+    "impact_factor": 5,
+    "core_score": 0.1
+  },
+  {
+    "id": "ACE",
+    "name": "ACM International Conference on Advances in Computer Entertainment (merged with DIMEA, Digital Interactive Media in Entertainment and Arts, in 2009)",
+    "acronym": "ACE",
+    "url": null,
+    "topics": [],
+    "rank": "C",
+    "impact_factor": 5,
+    "core_score": 0.5
+  },
+  {
+    "id": "SIGSPATIAL",
+    "name": "ACM International Conference on Advances in Geographic Information Systems",
+    "acronym": "SIGSPATIAL",
+    "url": null,
+    "topics": [],
+    "rank": "A",
+    "impact_factor": 9,
+    "core_score": 0.9
+  },
+  {
+    "id": "CoNEXT",
+    "name": "ACM International Conference on Emerging Networking Experiments and Technologies",
+    "acronym": "CoNEXT",
+    "url": null,
+    "topics": [],
+    "rank": "A",
+    "impact_factor": 5,
+    "core_score": 0.9
+  },
+  {
+    "id": "CIKM",
+    "name": "ACM International Conference on Information and Knowledge Management",
+    "acronym": "CIKM",
+    "url": null,
+    "topics": [],
+    "rank": "A",
+    "impact_factor": 9,
+    "core_score": 0.9
+  },
+  {
+    "id": "ISS",
+    "name": "ACM International Conference on Interactive Surfaces and Spaces (was International Workshop on Horizontal Interactive Human-Computer Systems: Tabletop)",
+    "acronym": "ISS",
+    "url": null,
+    "topics": [],
+    "rank": "Journal Published",
+    "impact_factor": 4,
+    "core_score": 0.85
+  },
+  {
+    "id": "KDD",
+    "name": "ACM International Conference on Knowledge Discovery and Data Mining",
+    "acronym": "KDD",
+    "url": null,
+    "topics": [],
+    "rank": "A*",
+    "impact_factor": 10,
+    "core_score": 1
+  },
+  {
+    "id": "MOBICOM",
+    "name": "ACM International Conference on Mobile Computing and Networking",
+    "acronym": "MOBICOM",
+    "url": null,
+    "topics": [],
+    "rank": "A*",
+    "impact_factor": 10,
+    "core_score": 1
+  },
+  {
+    "id": "RecSys",
+    "name": "ACM International Conference on Recommender Systems",
+    "acronym": "RecSys",
+    "url": null,
+    "topics": [],
+    "rank": "A",
+    "impact_factor": 9,
+    "core_score": 0.9
+  },
+  {
+    "id": "SIGIR",
+    "name": "ACM International Conference on Research and Development in Information Retrieval",
+    "acronym": "SIGIR",
+    "url": null,
+    "topics": [],
+    "rank": "A*",
+    "impact_factor": 10,
+    "core_score": 1
+  },
+  {
+    "id": "ICS",
+    "name": "ACM International Conference on Supercomputing",
+    "acronym": "ICS",
+    "url": null,
+    "topics": [],
+    "rank": "A",
+    "impact_factor": 9,
+    "core_score": 0.9
+  },
+  {
+    "id": "FSE",
+    "name": "ACM International Conference on the Foundations of Software Engineering (was ESEC/FSE, changed 2024; duplicate previously listed as ESEC, removed from DB)",
+    "acronym": "FSE",
+    "url": null,
+    "topics": [],
+    "rank": "A*",
+    "impact_factor": 5,
+    "core_score": 1
+  },
+  {
+    "id": "WSDM",
+    "name": "ACM International Conference on Web Search and Data Mining",
+    "acronym": "WSDM",
+    "url": null,
+    "topics": [],
+    "rank": "A",
+    "impact_factor": 9,
+    "core_score": 0.9
+  },
+  {
+    "id": "UbiComp",
+    "name": "ACM International Joint Conference on Pervasive and Ubiquitous Computing (PERVASIVE and UbiComp combined from 2013)",
+    "acronym": "UbiComp",
+    "url": null,
+    "topics": [],
+    "rank": "journal published",
+    "impact_factor": 8.5,
+    "core_score": 0.85
+  },
+  {
+    "id": "ISCA",
+    "name": "ACM International Symposium on Computer Architecture",
+    "acronym": "ISCA",
+    "url": null,
+    "topics": [],
+    "rank": "A*",
+    "impact_factor": 10,
+    "core_score": 1
+  },
+  {
+    "id": "HPDC",
+    "name": "ACM International Symposium on High Performance Distributed Computing",
+    "acronym": "HPDC",
+    "url": null,
+    "topics": [],
+    "rank": "A",
+    "impact_factor": 9,
+    "core_score": 0.9
+  },
+  {
+    "id": "IWCMC",
+    "name": "ACM International Wireless Communications and Mobile Computing Conference",
+    "acronym": "IWCMC",
+    "url": null,
+    "topics": [],
+    "rank": "B",
+    "impact_factor": 7,
+    "core_score": 0.7
+  },
+  {
+    "id": "ACMMM",
+    "name": "ACM Multimedia",
+    "acronym": "ACMMM",
+    "url": null,
+    "topics": [],
+    "rank": "A*",
+    "impact_factor": 5,
+    "core_score": 1
+  },
+  {
+    "id": "SIGGRAPH",
+    "name": "ACM SIG International Conference on Computer Graphics and Interactive Techniques",
+    "acronym": "SIGGRAPH",
+    "url": null,
+    "topics": [],
+    "rank": "A*",
+    "impact_factor": 5,
+    "core_score": 1
+  },
+  {
+    "id": "SCA",
+    "name": "ACM SIGGRAPH/Eurographics Symposium on Computer Animation",
+    "acronym": "SCA",
+    "url": null,
+    "topics": [],
+    "rank": "B",
+    "impact_factor": 4,
+    "core_score": 0.7
+  },
+  {
+    "id": "Mobisys",
+    "name": "ACM SIGMOBILE International Conference on Mobile Systems, Applications and Services",
+    "acronym": "Mobisys",
+    "url": null,
+    "topics": [],
+    "rank": "A",
+    "impact_factor": 5,
+    "core_score": 0.9
+  },
+  {
+    "id": "PODS",
+    "name": "ACM SIGMOD-SIGACT-SIGART Conference on Principles of Database Systems",
+    "acronym": "PODS",
+    "url": null,
+    "topics": [],
+    "rank": "A*",
+    "impact_factor": 10,
+    "core_score": 1
+  },
+  {
+    "id": "SOSP",
+    "name": "ACM SIGOPS Symposium on Operating Systems Principles",
+    "acronym": "SOSP",
+    "url": null,
+    "topics": [],
+    "rank": "A*",
+    "impact_factor": 10,
+    "core_score": 1
+  },
+  {
+    "id": "LCTES",
+    "name": "ACM SIGPLAN Conference on Languages, Compilers and Tools for Embedded Systems",
+    "acronym": "LCTES",
+    "url": null,
+    "topics": [],
+    "rank": "B",
+    "impact_factor": 7,
+    "core_score": 0.7
+  },
+  {
+    "id": "PEPM",
+    "name": "ACM SIGPLAN Workshop on Partial Evaluation and Program Manipulation",
+    "acronym": "PEPM",
+    "url": null,
+    "topics": [],
+    "rank": "C",
+    "impact_factor": 5,
+    "core_score": 0.5
+  },
+  {
+    "id": "PADS",
+    "name": "ACM SIGSIM Conference on Principles of Advanced Discrete Simulation (was Parallel and Distributed Simulation)",
+    "acronym": "PADS",
+    "url": null,
+    "topics": [],
+    "rank": "B",
+    "impact_factor": 7,
+    "core_score": 0.7
+  },
+  {
+    "id": "SIGUCCS",
+    "name": "ACM SIGUCCS Conference on User Services",
+    "acronym": "SIGUCCS",
+    "url": null,
+    "topics": [],
+    "rank": "National: USA",
+    "impact_factor": 2,
+    "core_score": 0.2
+  },
+  {
+    "id": "SIGCSE",
+    "name": "ACM Special Interest Group on Computer Science Education Conference",
+    "acronym": "SIGCSE",
+    "url": null,
+    "topics": [],
+    "rank": "A",
+    "impact_factor": 9,
+    "core_score": 0.9
+  },
+  {
+    "id": "SIGMOD",
+    "name": "ACM Special Interest Group on Management of Data Conference",
+    "acronym": "SIGMOD",
+    "url": null,
+    "topics": [],
+    "rank": "A*",
+    "impact_factor": 10,
+    "core_score": 1
+  },
+  {
+    "id": "Group",
+    "name": "ACM Special Interest Group on Supporting Group Work (was SIGGRoup)",
+    "acronym": "Group",
+    "url": null,
+    "topics": [],
+    "rank": "B",
+    "impact_factor": 7,
+    "core_score": 0.7
+  },
+  {
+    "id": "SACMAT",
+    "name": "ACM Symposium on Access Control Models and Technologies (previously ACM Workshop on Role-Based Access Control, RBAC, changed in 2000)",
+    "acronym": "SACMAT",
+    "url": null,
+    "topics": [],
+    "rank": "C",
+    "impact_factor": 4,
+    "core_score": 0.5
+  },
+  {
+    "id": "SAC",
+    "name": "ACM Symposium on Applied Computing",
+    "acronym": "SAC",
+    "url": null,
+    "topics": [],
+    "rank": "Multiconference",
+    "impact_factor": 2,
+    "core_score": 0.2
+  },
+  {
+    "id": "DocEng",
+    "name": "ACM Symposium on Document Engineering",
+    "acronym": "DocEng",
+    "url": null,
+    "topics": [],
+    "rank": "B",
+    "impact_factor": 7,
+    "core_score": 0.7
+  },
+  {
+    "id": "MOBIHOC",
+    "name": "ACM Symposium on Mobile Ad Hoc Networking and Computing",
+    "acronym": "MOBIHOC",
+    "url": null,
+    "topics": [],
+    "rank": "A",
+    "impact_factor": 9,
+    "core_score": 0.9
+  },
+  {
+    "id": "PODC",
+    "name": "ACM Symposium on Principles of Distributed Computing",
+    "acronym": "PODC",
+    "url": null,
+    "topics": [],
+    "rank": "A*",
+    "impact_factor": 10,
+    "core_score": 1
+  },
+  {
+    "id": "SPM",
+    "name": "ACM Symposium on Solid and Physical Modelling",
+    "acronym": "SPM",
+    "url": null,
+    "topics": [],
+    "rank": "C",
+    "impact_factor": 5,
+    "core_score": 0.5
+  },
+  {
+    "id": "STOC",
+    "name": "ACM Symposium on Theory of Computing",
+    "acronym": "STOC",
+    "url": null,
+    "topics": [],
+    "rank": "A*",
+    "impact_factor": 5,
+    "core_score": 1
+  },
+  {
+    "id": "UIST",
+    "name": "ACM Symposium on User Interface Software and Technology",
+    "acronym": "UIST",
+    "url": null,
+    "topics": [],
+    "rank": "A*",
+    "impact_factor": 5,
+    "core_score": 1
+  },
+  {
+    "id": "VRST",
+    "name": "ACM Virtual Reality Software and Technology",
+    "acronym": "VRST",
+    "url": null,
+    "topics": [],
+    "rank": "A",
+    "impact_factor": 9,
+    "core_score": 0.9
+  },
+  {
+    "id": "HOTNETS",
+    "name": "ACM Workshop on Hot Topics in Networks",
+    "acronym": "HOTNETS",
+    "url": null,
+    "topics": [],
+    "rank": "National: USA",
+    "impact_factor": 2,
+    "core_score": 0.2
+  },
+  {
+    "id": "POPL",
+    "name": "ACM-SIGACT Symposium on Principles of Programming Languages",
+    "acronym": "POPL",
+    "url": null,
+    "topics": [],
+    "rank": "A*",
+    "impact_factor": 10,
+    "core_score": 1
+  },
+  {
+    "id": "PLDI",
+    "name": "ACM-SIGPLAN Conference on Programming Language Design and Implementation",
+    "acronym": "PLDI",
+    "url": null,
+    "topics": [],
+    "rank": "A*",
+    "impact_factor": 10,
+    "core_score": 1
+  },
+  {
+    "id": "I3DG",
+    "name": "ACM-SIGRAPH Interactive 3D Graphics and Games",
+    "acronym": "I3DG",
+    "url": null,
+    "topics": [],
+    "rank": "B",
+    "impact_factor": 7,
+    "core_score": 0.7
+  },
+  {
+    "id": "HRI",
+    "name": "ACM/IEEE International Conference on Human-Robot Interaction",
+    "acronym": "HRI",
+    "url": null,
+    "topics": [],
+    "rank": "A",
+    "impact_factor": 9,
+    "core_score": 0.9
+  },
+  {
+    "id": "MSWIM",
+    "name": "ACM/IEEE International Conference on Modelling, Analysis and Simulation of Wireless and Mobile Systems",
+    "acronym": "MSWIM",
+    "url": null,
+    "topics": [],
+    "rank": "A",
+    "impact_factor": 5,
+    "core_score": 0.9
+  },
+  {
+    "id": "SEC",
+    "name": "ACM/IEEE Symposium on Edge Computing",
+    "acronym": "SEC",
+    "url": null,
+    "topics": [],
+    "rank": "unranked",
+    "impact_factor": 1,
+    "core_score": 0.1
+  },
+  {
+    "id": "Middleware",
+    "name": "ACM/IFIP/USENIX International Middleware Conference",
+    "acronym": "Middleware",
+    "url": null,
+    "topics": [],
+    "rank": "A",
+    "impact_factor": 4,
+    "core_score": 0.9
+  },
+  {
+    "id": "SODA",
+    "name": "ACM/SIAM Symposium on Discrete Algorithms",
+    "acronym": "SODA",
+    "url": null,
+    "topics": [],
+    "rank": "A*",
+    "impact_factor": 10,
+    "core_score": 1
+  },
+  {
+    "id": "ICPE",
+    "name": "ACM/SPEC International Conference on Performance Engineering",
+    "acronym": "ICPE",
+    "url": null,
+    "topics": [],
+    "rank": "B",
+    "impact_factor": 7,
+    "core_score": 0.7
+  },
+  {
+    "id": "AICCSA",
+    "name": "ACS/IEEE International Conference on Computer Systems and Applications",
+    "acronym": "AICCSA",
+    "url": null,
+    "topics": [],
+    "rank": "C",
+    "impact_factor": 5,
+    "core_score": 0.5
+  },
+  {
+    "id": "ACIVS",
+    "name": "Advanced Concepts for Intelligent Vision Systems",
+    "acronym": "ACIVS",
+    "url": null,
+    "topics": [],
+    "rank": "B",
+    "impact_factor": 3,
+    "core_score": 0.7
+  },
+  {
+    "id": "AVI",
+    "name": "Advanced Visual Interfaces",
+    "acronym": "AVI",
+    "url": null,
+    "topics": [],
+    "rank": "B",
+    "impact_factor": 5,
+    "core_score": 0.7
+  },
+  {
+    "id": "CRYPTO",
+    "name": "Advances in Cryptology",
+    "acronym": "CRYPTO",
+    "url": null,
+    "topics": [],
+    "rank": "A*",
+    "impact_factor": 10,
+    "core_score": 1
+  },
+  {
+    "id": "AiML",
+    "name": "Advances in Modal Logic",
+    "acronym": "AiML",
+    "url": null,
+    "topics": [],
+    "rank": "B",
+    "impact_factor": 7,
+    "core_score": 0.7
+  },
+  {
+    "id": "NeurIPS",
+    "name": "Advances in Neural Information Processing Systems (was NIPS)",
+    "acronym": "NeurIPS",
+    "url": null,
+    "topics": [],
+    "rank": "A*",
+    "impact_factor": 10,
+    "core_score": 1
+  },
+  {
+    "id": "ALT",
+    "name": "Algorithmic Learning Theory",
+    "acronym": "ALT",
+    "url": null,
+    "topics": [],
+    "rank": "B",
+    "impact_factor": 7,
+    "core_score": 0.7
+  },
+  {
+    "id": "WADS",
+    "name": "Algorithms and Data Structures Symposium (was Workshop on Algorithms and Data Structures)",
+    "acronym": "WADS",
+    "url": null,
+    "topics": [],
+    "rank": "B",
+    "impact_factor": 7,
+    "core_score": 0.7
+  },
+  {
+    "id": "AMIA",
+    "name": "American Medical Informatics Annual Fall Symposium",
+    "acronym": "AMIA",
+    "url": null,
+    "topics": [],
+    "rank": "National: USA",
+    "impact_factor": 5,
+    "core_score": 0.2
+  },
+  {
+    "id": "ACSAC",
+    "name": "Annual Computer Security Applications Conference",
+    "acronym": "ACSAC",
+    "url": null,
+    "topics": [],
+    "rank": "A",
+    "impact_factor": 4,
+    "core_score": 0.9
+  },
+  {
+    "id": "CSL",
+    "name": "Annual Conference on Computer Science Logic",
+    "acronym": "CSL",
+    "url": null,
+    "topics": [],
+    "rank": "B",
+    "impact_factor": 7,
+    "core_score": 0.7
+  },
+  {
+    "id": "ITiCSE",
+    "name": "Annual Conference on Innovation and Technology in Computer Science Education",
+    "acronym": "ITiCSE",
+    "url": null,
+    "topics": [],
+    "rank": "B",
+    "impact_factor": 7,
+    "core_score": 0.7
+  },
+  {
+    "id": "PST",
+    "name": "Annual Conference on Privacy, Security and Trust",
+    "acronym": "PST",
+    "url": null,
+    "topics": [],
+    "rank": "C",
+    "impact_factor": 5,
+    "core_score": 0.5
+  },
+  {
+    "id": "ISPR",
+    "name": "Annual International Workshop on Presence",
+    "acronym": "ISPR",
+    "url": null,
+    "topics": [],
+    "rank": "C",
+    "impact_factor": 5,
+    "core_score": 0.5
+  },
+  {
+    "id": "CogSci",
+    "name": "Annual Meeting of the Cognitive Science Society",
+    "acronym": "CogSci",
+    "url": null,
+    "topics": [],
+    "rank": "B",
+    "impact_factor": 7,
+    "core_score": 0.7
+  },
+  {
+    "id": "SIGdial",
+    "name": "Annual Meeting of the Special Interest Group on Discourse and Dialog",
+    "acronym": "SIGdial",
+    "url": null,
+    "topics": [],
+    "rank": "B",
+    "impact_factor": 7,
+    "core_score": 0.7
+  },
+  {
+    "id": "IV-App",
+    "name": "Applications of Information Visualization",
+    "acronym": "IV-App",
+    "url": null,
+    "topics": [],
+    "rank": "C",
+    "impact_factor": 5,
+    "core_score": 0.5
+  },
+  {
+    "id": "NLDB",
+    "name": "Applications of Natural Language to Data Bases",
+    "acronym": "NLDB",
+    "url": null,
+    "topics": [],
+    "rank": "C",
+    "impact_factor": 5,
+    "core_score": 0.5
+  },
+  {
+    "id": "ACC",
+    "name": "Applied Computing Conference",
+    "acronym": "ACC",
+    "url": null,
+    "topics": [],
+    "rank": "C",
+    "impact_factor": 5,
+    "core_score": 0.5
+  },
+  {
+    "id": "ASPLOS",
+    "name": "Architectural Support for Programming Languages and Operating Systems",
+    "acronym": "ASPLOS",
+    "url": null,
+    "topics": [],
+    "rank": "A*",
+    "impact_factor": 10,
+    "core_score": 1
+  },
+  {
+    "id": "AIAI",
+    "name": "Artificial Intelligence Applications and Innovations",
+    "acronym": "AIAI",
+    "url": null,
+    "topics": [],
+    "rank": "C",
+    "impact_factor": 5,
+    "core_score": 0.5
+  },
+  {
+    "id": "ArtsIT",
+    "name": "ArtsIT, Interactivity & Game Creation (was International Conference on Arts and Technology)",
+    "acronym": "ArtsIT",
+    "url": null,
+    "topics": [],
+    "rank": "C",
+    "impact_factor": 5,
+    "core_score": 0.5
+  },
+  {
+    "id": "ASPDAC",
+    "name": "Asia and South Pacific Design Automation Conference",
+    "acronym": "ASPDAC",
+    "url": null,
+    "topics": [],
+    "rank": "C",
+    "impact_factor": 5,
+    "core_score": 0.5
+  },
+  {
+    "id": "AsiaCCS",
+    "name": "Asia Conference on Information, Computer and Communications Security",
+    "acronym": "AsiaCCS",
+    "url": null,
+    "topics": [],
+    "rank": "A",
+    "impact_factor": 9,
+    "core_score": 0.9
+  },
+  {
+    "id": "APCC",
+    "name": "Asia Pacific Conference on Communications",
+    "acronym": "APCC",
+    "url": null,
+    "topics": [],
+    "rank": "C",
+    "impact_factor": 5,
+    "core_score": 0.5
+  },
+  {
+    "id": "IES",
+    "name": "Asia Pacific Symposium on Intelligent and Evolutionary Systems (was Australia-Japan Joint Workshop on  Intelligent and Evolutionary Systems)",
+    "acronym": "IES",
+    "url": null,
+    "topics": [],
+    "rank": "C",
+    "impact_factor": 5,
+    "core_score": 0.5
+  },
+  {
+    "id": "APBC",
+    "name": "Asia-Pacific Bioinformatics Conference",
+    "acronym": "APBC",
+    "url": null,
+    "topics": [],
+    "rank": "B",
+    "impact_factor": 7,
+    "core_score": 0.7
+  },
+  {
+    "id": "APCCM",
+    "name": "Asia-Pacific Conference on Conceptual Modelling",
+    "acronym": "APCCM",
+    "url": null,
+    "topics": [],
+    "rank": "Australasian C",
+    "impact_factor": 2,
+    "core_score": 0.2
+  },
+  {
+    "id": "APNOMS",
+    "name": "Asia-Pacific Network Operations and Management Symposium",
+    "acronym": "APNOMS",
+    "url": null,
+    "topics": [],
+    "rank": "C",
+    "impact_factor": 5,
+    "core_score": 0.5
+  },
+  {
+    "id": "APSCC",
+    "name": "Asia-Pacific Services Computing Conference",
+    "acronym": "APSCC",
+    "url": null,
+    "topics": [],
+    "rank": "C",
+    "impact_factor": 5,
+    "core_score": 0.5
+  },
+  {
+    "id": "APSEC",
+    "name": "Asia-Pacific Software Engineering Conference",
+    "acronym": "APSEC",
+    "url": null,
+    "topics": [],
+    "rank": "C",
+    "impact_factor": 5,
+    "core_score": 0.5
+  },
+  {
+    "id": "ACCV",
+    "name": "Asian Conference on Computer Vision",
+    "acronym": "ACCV",
+    "url": null,
+    "topics": [],
+    "rank": "B",
+    "impact_factor": 7,
+    "core_score": 0.7
+  },
+  {
+    "id": "ACIIDS",
+    "name": "Asian Conference on Intelligent Information and Database Systems",
+    "acronym": "ACIIDS",
+    "url": null,
+    "topics": [],
+    "rank": "B",
+    "impact_factor": 4.6,
+    "core_score": 0.7
+  },
+  {
+    "id": "ACML",
+    "name": "Asian Conference on Machine Learning",
+    "acronym": "ACML",
+    "url": null,
+    "topics": [],
+    "rank": "Unranked",
+    "impact_factor": 4.7,
+    "core_score": 0.1
+  },
+  {
+    "id": "APLAS",
+    "name": "ASIAN Symposium on Programming Languages and Systems",
+    "acronym": "APLAS",
+    "url": null,
+    "topics": [],
+    "rank": "B",
+    "impact_factor": 7,
+    "core_score": 0.7
+  },
+  {
+    "id": "ACSSC",
+    "name": "Asilomar Conference on Signals, Systems and Computing",
+    "acronym": "ACSSC",
+    "url": null,
+    "topics": [],
+    "rank": "National: USA",
+    "impact_factor": 2,
+    "core_score": 0.2
+  },
+  {
+    "id": "ACL",
+    "name": "Association for Computational Linguistics",
+    "acronym": "ACL",
+    "url": null,
+    "topics": [],
+    "rank": "A*",
+    "impact_factor": 10,
+    "core_score": 1
+  },
+  {
+    "id": "CAADRIA",
+    "name": "Association for Computer-Aided Architectural Design Research in Asia (CAADRIA) annual conference",
+    "acronym": "CAADRIA",
+    "url": null,
+    "topics": [],
+    "rank": "C",
+    "impact_factor": 5,
+    "core_score": 0.5
+  },
+  {
+    "id": "ACCMCC",
+    "name": "Australasian Conference on Combinatorial Mathematics and Combinatorial Computing",
+    "acronym": "ACCMCC",
+    "url": null,
+    "topics": [],
+    "rank": "Australasian C",
+    "impact_factor": 2,
+    "core_score": 0.2
+  },
+  {
+    "id": "ACISP",
+    "name": "Australasian Conference on Information Security and Privacy",
+    "acronym": "ACISP",
+    "url": null,
+    "topics": [],
+    "rank": "Australasian B",
+    "impact_factor": 4,
+    "core_score": 0.2
+  },
+  {
+    "id": "ACRA",
+    "name": "Australasian Conference on Robotics and Automation",
+    "acronym": "ACRA",
+    "url": null,
+    "topics": [],
+    "rank": "Australasian C",
+    "impact_factor": 2,
+    "core_score": 0.2
+  },
+  {
+    "id": "ADC",
+    "name": "Australasian Database Conference",
+    "acronym": "ADC",
+    "url": null,
+    "topics": [],
+    "rank": "Australasian B",
+    "impact_factor": 2,
+    "core_score": 0.2
+  },
+  {
+    "id": "ADCS",
+    "name": "Australasian Document Computing Symposium",
+    "acronym": "ADCS",
+    "url": null,
+    "topics": [],
+    "rank": "Australasian B",
+    "impact_factor": 2,
+    "core_score": 0.2
+  },
+  {
+    "id": "AISC",
+    "name": "Australasian Information Security Conference",
+    "acronym": "AISC",
+    "url": null,
+    "topics": [],
+    "rank": "Australasian C",
+    "impact_factor": 2,
+    "core_score": 0.2
+  },
+  {
+    "id": "AI",
+    "name": "Australasian Joint Conference on Artificial Intelligence",
+    "acronym": "AI",
+    "url": null,
+    "topics": [],
+    "rank": "Australasian B",
+    "impact_factor": 2,
+    "core_score": 0.2
+  },
+  {
+    "id": "ALTA",
+    "name": "Australasian Language Technology Workshop",
+    "acronym": "ALTA",
+    "url": null,
+    "topics": [],
+    "rank": "Australasian C",
+    "impact_factor": 2,
+    "core_score": 0.2
+  },
+  {
+    "id": "SST",
+    "name": "Australasian Speech Science and Technology",
+    "acronym": "SST",
+    "url": null,
+    "topics": [],
+    "rank": "Australasian C",
+    "impact_factor": 2,
+    "core_score": 0.2
+  },
+  {
+    "id": "AusPDC",
+    "name": "Australasian Symposium on Parallel and Distributed Computing (was AusGrid)",
+    "acronym": "AusPDC",
+    "url": null,
+    "topics": [],
+    "rank": "Australasian C",
+    "impact_factor": 2,
+    "core_score": 0.2
+  },
+  {
+    "id": "OZCHI",
+    "name": "Australian Computer Human Interaction Conference",
+    "acronym": "OZCHI",
+    "url": null,
+    "topics": [],
+    "rank": "Australasian B",
+    "impact_factor": 5,
+    "core_score": 0.2
+  },
+  {
+    "id": "AusDM",
+    "name": "Australian Data Mining Conference",
+    "acronym": "AusDM",
+    "url": null,
+    "topics": [],
+    "rank": "Australasian C",
+    "impact_factor": 2,
+    "core_score": 0.2
+  },
+  {
+    "id": "AICE",
+    "name": "Australian Institute of Computer Ethics Conference",
+    "acronym": "AICE",
+    "url": null,
+    "topics": [],
+    "rank": "Australasian C",
+    "impact_factor": 2,
+    "core_score": 0.2
+  },
+  {
+    "id": "ASE",
+    "name": "Automated Software Engineering Conference",
+    "acronym": "ASE",
+    "url": null,
+    "topics": [],
+    "rank": "A*",
+    "impact_factor": 5,
+    "core_score": 1
+  },
+  {
+    "id": "AST",
+    "name": "Automation of Software Test",
+    "acronym": "AST",
+    "url": null,
+    "topics": [],
+    "rank": "C",
+    "impact_factor": 5,
+    "core_score": 0.5
+  },
+  {
+    "id": "BSN",
+    "name": "Body Sensor Networks",
+    "acronym": "BSN",
+    "url": null,
+    "topics": [],
+    "rank": "C",
+    "impact_factor": 5,
+    "core_score": 0.5
+  },
+  {
+    "id": "HCI",
+    "name": "British Computer Society Conference on Human-Computer Interaction",
+    "acronym": "HCI",
+    "url": null,
+    "topics": [],
+    "rank": "National",
+    "impact_factor": 2,
+    "core_score": 0.2
+  },
+  {
+    "id": "BMVC",
+    "name": "British Machine Vision Conference",
+    "acronym": "BMVC",
+    "url": null,
+    "topics": [],
+    "rank": "A",
+    "impact_factor": 9,
+    "core_score": 0.9
+  },
+  {
+    "id": "CHI PLAY",
+    "name": "CHI PLAY: The Annual Symposium on Computer-Human Interaction in Play",
+    "acronym": "CHI PLAY",
+    "url": null,
+    "topics": [],
+    "rank": "Journal Published",
+    "impact_factor": 8.5,
+    "core_score": 0.85
+  },
+  {
+    "id": "CTW",
+    "name": "Cologne-Twente Workshop on Graphs and Combinatorial Optimization",
+    "acronym": "CTW",
+    "url": null,
+    "topics": [],
+    "rank": "C",
+    "impact_factor": 5,
+    "core_score": 0.5
+  },
+  {
+    "id": "CPM",
+    "name": "Combinatorial Pattern Matching",
+    "acronym": "CPM",
+    "url": null,
+    "topics": [],
+    "rank": "B",
+    "impact_factor": 4,
+    "core_score": 0.7
+  },
+  {
+    "id": "CiE",
+    "name": "Computability in Europe: Logic and Theory of Algorithms",
+    "acronym": "CiE",
+    "url": null,
+    "topics": [],
+    "rank": "C",
+    "impact_factor": 5,
+    "core_score": 0.5
+  },
+  {
+    "id": "CISIS",
+    "name": "Computational Intelligence in Security for Information Systems",
+    "acronym": "CISIS",
+    "url": null,
+    "topics": [],
+    "rank": "National: Spain",
+    "impact_factor": 2,
+    "core_score": 0.2
+  },
+  {
+    "id": "CAV",
+    "name": "Computer Aided Verification",
+    "acronym": "CAV",
+    "url": null,
+    "topics": [],
+    "rank": "A*",
+    "impact_factor": 10,
+    "core_score": 1
+  },
+  {
+    "id": "CASC",
+    "name": "Computer Algebra in Scientific Computing",
+    "acronym": "CASC",
+    "url": null,
+    "topics": [],
+    "rank": "B",
+    "impact_factor": 7,
+    "core_score": 0.7
+  },
+  {
+    "id": "CAivDE",
+    "name": "Computer Animation, Information Visualisation, and Digital Effects",
+    "acronym": "CAivDE",
+    "url": null,
+    "topics": [],
+    "rank": "C",
+    "impact_factor": 5,
+    "core_score": 0.5
+  },
+  {
+    "id": "CGI",
+    "name": "Computer Graphics International",
+    "acronym": "CGI",
+    "url": null,
+    "topics": [],
+    "rank": "C",
+    "impact_factor": 5,
+    "core_score": 0.5
+  },
+  {
+    "id": "CSIT",
+    "name": "Computer Sciences and Information Technologies",
+    "acronym": "CSIT",
+    "url": null,
+    "topics": [],
+    "rank": "National",
+    "impact_factor": 2,
+    "core_score": 0.2
+  },
+  {
+    "id": "ISAGA",
+    "name": "Conference for the International Simulation and Gaming Association",
+    "acronym": "ISAGA",
+    "url": null,
+    "topics": [],
+    "rank": "C",
+    "impact_factor": 5,
+    "core_score": 0.5
+  },
+  {
+    "id": "UAI",
+    "name": "Conference in Uncertainty in Artificial Intelligence",
+    "acronym": "UAI",
+    "url": null,
+    "topics": [],
+    "rank": "A",
+    "impact_factor": 9,
+    "core_score": 0.9
+  },
+  {
+    "id": "AMTA",
+    "name": "Conference of the Association for Machine Translation in the Americas",
+    "acronym": "AMTA",
+    "url": null,
+    "topics": [],
+    "rank": "National/Regional",
+    "impact_factor": 2,
+    "core_score": 0.2
+  },
+  {
+    "id": "APORS",
+    "name": "Conference of the Association of Asian-Pacific Operational Research Societies",
+    "acronym": "APORS",
+    "url": null,
+    "topics": [],
+    "rank": "C",
+    "impact_factor": 5,
+    "core_score": 0.5
+  },
+  {
+    "id": "EAMT",
+    "name": "Conference of the European Association for Machine Translation",
+    "acronym": "EAMT",
+    "url": null,
+    "topics": [],
+    "rank": "C",
+    "impact_factor": 5,
+    "core_score": 0.5
+  },
+  {
+    "id": "EUSFLAT",
+    "name": "Conference of the European Society for Fuzzy Logic and Technologies",
+    "acronym": "EUSFLAT",
+    "url": null,
+    "topics": [],
+    "rank": "C",
+    "impact_factor": 5,
+    "core_score": 0.5
+  },
+  {
+    "id": "XP",
+    "name": "Conference on Agile Software Development",
+    "acronym": "XP",
+    "url": null,
+    "topics": [],
+    "rank": "B",
+    "impact_factor": 7,
+    "core_score": 0.7
+  },
+  {
+    "id": "CALCO",
+    "name": "Conference on Algebra and Coalgebra in Computer Science",
+    "acronym": "CALCO",
+    "url": null,
+    "topics": [],
+    "rank": "B",
+    "impact_factor": 7,
+    "core_score": 0.7
+  },
+  {
+    "id": "AAIM",
+    "name": "Conference on Algorithmic Aspects in Information and Management",
+    "acronym": "AAIM",
+    "url": null,
+    "topics": [],
+    "rank": "C",
+    "impact_factor": 5,
+    "core_score": 0.5
+  },
+  {
+    "id": "COCOA",
+    "name": "Conference on Combinatorial Optimization and Applications",
+    "acronym": "COCOA",
+    "url": null,
+    "topics": [],
+    "rank": "C",
+    "impact_factor": 5,
+    "core_score": 0.5
+  },
+  {
+    "id": "CoNLL",
+    "name": "Conference on Computational Natural Language Learning",
+    "acronym": "CoNLL",
+    "url": null,
+    "topics": [],
+    "rank": "B",
+    "impact_factor": 7,
+    "core_score": 0.7
+  },
+  {
+    "id": "FedCSIS",
+    "name": "CONFERENCE ON COMPUTER SCIENCE AND INTELLIGENCE SYSTEMS",
+    "acronym": "FedCSIS",
+    "url": null,
+    "topics": [],
+    "rank": "Multi-conference",
+    "impact_factor": 2,
+    "core_score": 0.2
+  },
+  {
+    "id": "FAST",
+    "name": "Conference on File and Storage Technologies",
+    "acronym": "FAST",
+    "url": null,
+    "topics": [],
+    "rank": "A",
+    "impact_factor": 9,
+    "core_score": 0.9
+  },
+  {
+    "id": "FUN",
+    "name": "Conference on Fun with Algorithms",
+    "acronym": "FUN",
+    "url": null,
+    "topics": [],
+    "rank": "National: Italy",
+    "impact_factor": 2,
+    "core_score": 0.2
+  },
+  {
+    "id": "COG",
+    "name": "Conference on Games (was Computational Intelligence and Games CIG)",
+    "acronym": "COG",
+    "url": null,
+    "topics": [],
+    "rank": "C",
+    "impact_factor": 5,
+    "core_score": 0.5
+  },
+  {
+    "id": "CISS",
+    "name": "Conference on Information Sciences and Systems",
+    "acronym": "CISS",
+    "url": null,
+    "topics": [],
+    "rank": "National: USA",
+    "impact_factor": 2,
+    "core_score": 0.2
+  },
+  {
+    "id": "ICIN",
+    "name": "Conference on Innovation in Clouds, Internet and Networks",
+    "acronym": "ICIN",
+    "url": null,
+    "topics": [],
+    "rank": "National: France",
+    "impact_factor": 2,
+    "core_score": 0.2
+  },
+  {
+    "id": "CIDR",
+    "name": "Conference on Innovative Data Systems Research",
+    "acronym": "CIDR",
+    "url": null,
+    "topics": [],
+    "rank": "A",
+    "impact_factor": 9,
+    "core_score": 0.9
+  },
+  {
+    "id": "IPCO",
+    "name": "Conference on Integer Programming and Combinatorial Optimization",
+    "acronym": "IPCO",
+    "url": null,
+    "topics": [],
+    "rank": "A",
+    "impact_factor": 9,
+    "core_score": 0.9
+  },
+  {
+    "id": "CICM",
+    "name": "Conference on Intelligent Computer Mathematics",
+    "acronym": "CICM",
+    "url": null,
+    "topics": [],
+    "rank": "C",
+    "impact_factor": 5,
+    "core_score": 0.5
+  },
+  {
+    "id": "ITP",
+    "name": "Conference on Interactive Theorem Proving (previously TPHOLs, changed in 2009)",
+    "acronym": "ITP",
+    "url": null,
+    "topics": [],
+    "rank": "A",
+    "impact_factor": 9,
+    "core_score": 0.9
+  },
+  {
+    "id": "COLT",
+    "name": "Conference on Learning Theory",
+    "acronym": "COLT",
+    "url": null,
+    "topics": [],
+    "rank": "A*",
+    "impact_factor": 5,
+    "core_score": 1
+  },
+  {
+    "id": "CoRL",
+    "name": "Conference on Robot Learning",
+    "acronym": "CoRL",
+    "url": null,
+    "topics": [],
+    "rank": "Unranked",
+    "impact_factor": 1,
+    "core_score": 0.1
+  },
+  {
+    "id": "SCN",
+    "name": "Conference on Security and Cryptography for Networks",
+    "acronym": "SCN",
+    "url": null,
+    "topics": [],
+    "rank": "National: Italy",
+    "impact_factor": 2,
+    "core_score": 0.2
+  },
+  {
+    "id": "CSEET",
+    "name": "Conference on Software Engineering Education and Training (previously Conference is Software Engineering Education, CSEE, changed in 1997)",
+    "acronym": "CSEET",
+    "url": null,
+    "topics": [],
+    "rank": "C",
+    "impact_factor": 5,
+    "core_score": 0.5
+  },
+  {
+    "id": "SOFTCOM",
+    "name": "Conference on Software in Telecommunications and Computer Networks",
+    "acronym": "SOFTCOM",
+    "url": null,
+    "topics": [],
+    "rank": "National: Croatia",
+    "impact_factor": 2,
+    "core_score": 0.2
+  },
+  {
+    "id": "TAMC",
+    "name": "Conference on Theory and Applications of Models of Computation",
+    "acronym": "TAMC",
+    "url": null,
+    "topics": [],
+    "rank": "C",
+    "impact_factor": 5,
+    "core_score": 0.5
+  },
+  {
+    "id": "VDA",
+    "name": "Conference on Visualization and Data Analysis",
+    "acronym": "VDA",
+    "url": null,
+    "topics": [],
+    "rank": "National: USA",
+    "impact_factor": 2,
+    "core_score": 0.2
+  },
+  {
+    "id": "CDVE",
+    "name": "Cooperative Design, Visualization, and Engineering",
+    "acronym": "CDVE",
+    "url": null,
+    "topics": [],
+    "rank": "C",
+    "impact_factor": 5,
+    "core_score": 0.5
+  },
+  {
+    "id": "CT-RSA",
+    "name": "Cryptographers Track at RSA Conference",
+    "acronym": "CT-RSA",
+    "url": null,
+    "topics": [],
+    "rank": "B",
+    "impact_factor": 7,
+    "core_score": 0.7
+  },
+  {
+    "id": "SOFSEM",
+    "name": "Current Trends in Theory and Practice of Computer Science",
+    "acronym": "SOFSEM",
+    "url": null,
+    "topics": [],
+    "rank": "B",
+    "impact_factor": 7,
+    "core_score": 0.7
+  },
+  {
+    "id": "DCC",
+    "name": "Data Compression Conference",
+    "acronym": "DCC",
+    "url": null,
+    "topics": [],
+    "rank": "B",
+    "impact_factor": 7,
+    "core_score": 0.7
+  },
+  {
+    "id": "DaWaK",
+    "name": "Data Warehousing and Knowledge Discovery",
+    "acronym": "DaWaK",
+    "url": null,
+    "topics": [],
+    "rank": "B",
+    "impact_factor": 7,
+    "core_score": 0.7
+  },
+  {
+    "id": "BTW",
+    "name": "Datenbanksysteme für Business, Technologie und Web",
+    "acronym": "BTW",
+    "url": null,
+    "topics": [],
+    "rank": "National:Germany",
+    "impact_factor": 2,
+    "core_score": 0.2
+  },
+  {
+    "id": "DAC",
+    "name": "Design Automation Conf",
+    "acronym": "DAC",
+    "url": null,
+    "topics": [],
+    "rank": "TBR",
+    "impact_factor": 5,
+    "core_score": 0.1
+  },
+  {
+    "id": "DATE",
+    "name": "Design, Automation and Test in Europe Conference",
+    "acronym": "DATE",
+    "url": null,
+    "topics": [],
+    "rank": "B",
+    "impact_factor": 5,
+    "core_score": 0.7
+  },
+  {
+    "id": "DIS",
+    "name": "Designing Interactive Systems",
+    "acronym": "DIS",
+    "url": null,
+    "topics": [],
+    "rank": "A",
+    "impact_factor": 9,
+    "core_score": 0.9
+  },
+  {
+    "id": "DeSE",
+    "name": "Developments in eSystems Engineering",
+    "acronym": "DeSE",
+    "url": null,
+    "topics": [],
+    "rank": "C",
+    "impact_factor": 5,
+    "core_score": 0.5
+  },
+  {
+    "id": "DLT",
+    "name": "Developments in Language Theory",
+    "acronym": "DLT",
+    "url": null,
+    "topics": [],
+    "rank": "C",
+    "impact_factor": 5,
+    "core_score": 0.5
+  },
+  {
+    "id": "DAFX",
+    "name": "Digital Audio Effects Conference",
+    "acronym": "DAFX",
+    "url": null,
+    "topics": [],
+    "rank": "C",
+    "impact_factor": 5,
+    "core_score": 0.5
+  },
+  {
+    "id": "DIGRA",
+    "name": "Digital Games Research Conference",
+    "acronym": "DIGRA",
+    "url": null,
+    "topics": [],
+    "rank": "C",
+    "impact_factor": 5,
+    "core_score": 0.5
+  },
+  {
+    "id": "DICTA",
+    "name": "Digital Image Computing Techniques and Applications",
+    "acronym": "DICTA",
+    "url": null,
+    "topics": [],
+    "rank": "Australasian C",
+    "impact_factor": 2,
+    "core_score": 0.2
+  },
+  {
+    "id": "DS",
+    "name": "Discovery Science",
+    "acronym": "DS",
+    "url": null,
+    "topics": [],
+    "rank": "B",
+    "impact_factor": 7,
+    "core_score": 0.7
+  },
+  {
+    "id": "DNA",
+    "name": "DNA Computing and Molecular Programming",
+    "acronym": "DNA",
+    "url": null,
+    "topics": [],
+    "rank": "B",
+    "impact_factor": 7,
+    "core_score": 0.7
+  },
+  {
+    "id": "DLS",
+    "name": "Dynamic Languages Symposium",
+    "acronym": "DLS",
+    "url": null,
+    "topics": [],
+    "rank": "C",
+    "impact_factor": 5,
+    "core_score": 0.5
+  },
+  {
+    "id": "EDM",
+    "name": "Educational Data Mining",
+    "acronym": "EDM",
+    "url": null,
+    "topics": [],
+    "rank": "B",
+    "impact_factor": 4.5,
+    "core_score": 0.7
+  },
+  {
+    "id": "EMAS",
+    "name": "EMAS (merger of DALT, AOSE and PROMAS)",
+    "acronym": "EMAS",
+    "url": null,
+    "topics": [],
+    "rank": "B",
+    "impact_factor": 7,
+    "core_score": 0.7
+  },
+  {
+    "id": "EMNLP",
+    "name": "Empirical Methods in Natural Language Processing",
+    "acronym": "EMNLP",
+    "url": null,
+    "topics": [],
+    "rank": "A*",
+    "impact_factor": 5,
+    "core_score": 1
+  },
+  {
+    "id": "EICS",
+    "name": "Engineering Interactive Computing Systems",
+    "acronym": "EICS",
+    "url": null,
+    "topics": [],
+    "rank": "Journal Published",
+    "impact_factor": 5,
+    "core_score": 0.85
+  },
+  {
+    "id": "ETHICOMP",
+    "name": "ETHICOMP Conference",
+    "acronym": "ETHICOMP",
+    "url": null,
+    "topics": [],
+    "rank": "C",
+    "impact_factor": 5,
+    "core_score": 0.5
+  },
+  {
+    "id": "EATIS",
+    "name": "EURO AMERICAN CONFERENCE ON TELEMATICS AND INFORMATION SYSTEMS",
+    "acronym": "EATIS",
+    "url": null,
+    "topics": [],
+    "rank": "C",
+    "impact_factor": 5,
+    "core_score": 0.5
+  },
+  {
+    "id": "Euro XR",
+    "name": "Euro XR International Conference (was Euro VR)",
+    "acronym": "Euro XR",
+    "url": null,
+    "topics": [],
+    "rank": "C",
+    "impact_factor": 5,
+    "core_score": 0.5
+  },
+  {
+    "id": "EUroComb",
+    "name": "EuroConference on Combinatorics, Graph Theory and Applications",
+    "acronym": "EUroComb",
+    "url": null,
+    "topics": [],
+    "rank": "C",
+    "impact_factor": 5,
+    "core_score": 0.5
+  },
+  {
+    "id": "EGPGV",
+    "name": "Eurographics Symposium on Parallel Graphics and Visualization",
+    "acronym": "EGPGV",
+    "url": null,
+    "topics": [],
+    "rank": "C",
+    "impact_factor": 5,
+    "core_score": 0.5
+  },
+  {
+    "id": "EuroVis",
+    "name": "Eurographics/IEEE Symposium on Visualization",
+    "acronym": "EuroVis",
+    "url": null,
+    "topics": [],
+    "rank": "B",
+    "impact_factor": 5,
+    "core_score": 0.7
+  },
+  {
+    "id": "ECRTS",
+    "name": "Euromicro Conference on Real-Time Systems",
+    "acronym": "ECRTS",
+    "url": null,
+    "topics": [],
+    "rank": "B",
+    "impact_factor": 7,
+    "core_score": 0.7
+  },
+  {
+    "id": "SEAA",
+    "name": "Euromicro Conference on Software Engineering and Advanced Applications",
+    "acronym": "SEAA",
+    "url": null,
+    "topics": [],
+    "rank": "B",
+    "impact_factor": 7,
+    "core_score": 0.7
+  },
+  {
+    "id": "PDP",
+    "name": "Euromicro International Conference on Parallel, Distributed and Network Based Processing",
+    "acronym": "PDP",
+    "url": null,
+    "topics": [],
+    "rank": "C",
+    "impact_factor": 5,
+    "core_score": 0.5
+  },
+  {
+    "id": "EACL",
+    "name": "European Association for Computational Linguistics",
+    "acronym": "EACL",
+    "url": null,
+    "topics": [],
+    "rank": "A",
+    "impact_factor": 5,
+    "core_score": 0.9
+  },
+  {
+    "id": "ECCO",
+    "name": "European Chapter on Combinatorial Optimization",
+    "acronym": "ECCO",
+    "url": null,
+    "topics": [],
+    "rank": "C",
+    "impact_factor": 5,
+    "core_score": 0.5
+  },
+  {
+    "id": "ECAI",
+    "name": "European Conference on Artificial Intelligence",
+    "acronym": "ECAI",
+    "url": null,
+    "topics": [],
+    "rank": "A",
+    "impact_factor": 9,
+    "core_score": 0.9
+  },
+  {
+    "id": "ECCB",
+    "name": "European Conference on Computational Biology",
+    "acronym": "ECCB",
+    "url": null,
+    "topics": [],
+    "rank": "C",
+    "impact_factor": 5,
+    "core_score": 0.5
+  },
+  {
+    "id": "ECSCW",
+    "name": "European Conference on Computer Supported Cooperative Work",
+    "acronym": "ECSCW",
+    "url": null,
+    "topics": [],
+    "rank": "B",
+    "impact_factor": 7,
+    "core_score": 0.7
+  },
+  {
+    "id": "ECCV",
+    "name": "European Conference on Computer Vision",
+    "acronym": "ECCV",
+    "url": null,
+    "topics": [],
+    "rank": "A*",
+    "impact_factor": 5,
+    "core_score": 1
+  },
+  {
+    "id": "ECDG",
+    "name": "European Conference on Digital Government (was European Conference on e-Government ECEG)",
+    "acronym": "ECDG",
+    "url": null,
+    "topics": [],
+    "rank": "C",
+    "impact_factor": 5,
+    "core_score": 0.5
+  },
+  {
+    "id": "EvoCOP",
+    "name": "European Conference on Evolutionary Computation in Combinatorial Optimisation",
+    "acronym": "EvoCOP",
+    "url": null,
+    "topics": [],
+    "rank": "B",
+    "impact_factor": 7,
+    "core_score": 0.7
+  },
+  {
+    "id": "EUROGP",
+    "name": "European Conference on Genetic Programming",
+    "acronym": "EUROGP",
+    "url": null,
+    "topics": [],
+    "rank": "B",
+    "impact_factor": 7,
+    "core_score": 0.7
+  },
+  {
+    "id": "ECIR",
+    "name": "European Conference on Information Retrieval",
+    "acronym": "ECIR",
+    "url": null,
+    "topics": [],
+    "rank": "A",
+    "impact_factor": 3,
+    "core_score": 0.9
+  },
+  {
+    "id": "ECML PKDD",
+    "name": "European Conference on Machine Learning and Principles and Practice of Knowledge Discovery in Database (PKDD and ECML combined from 2008)",
+    "acronym": "ECML PKDD",
+    "url": null,
+    "topics": [],
+    "rank": "A",
+    "impact_factor": 5,
+    "core_score": 0.9
+  },
+  {
+    "id": "ECMFA",
+    "name": "European Conference on Modelling Foundations and Applications",
+    "acronym": "ECMFA",
+    "url": null,
+    "topics": [],
+    "rank": "B",
+    "impact_factor": 7,
+    "core_score": 0.7
+  },
+  {
+    "id": "EUMAS",
+    "name": "European Conference on Multi-Agent Systems",
+    "acronym": "EUMAS",
+    "url": null,
+    "topics": [],
+    "rank": "C",
+    "impact_factor": 3,
+    "core_score": 0.5
+  }
+]
